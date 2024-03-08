@@ -14,7 +14,7 @@
 
 - output
   - type: String
-  - restrictions: must be a multiline string and end in quotes
+  - restrictions: must be a multiline string and end in quotes, must also be valid [Kotlin](https://kotlinlang.org/docs/getting-started.html)
 
 # Optional Fields
 
